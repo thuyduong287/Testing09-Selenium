@@ -1,0 +1,21 @@
+# URL ung dung
+
+login.url=
+dashboard.url=
+
+#thong tin dang nhap
+valid.username =
+valid.password=
+
+inavalid.username=
+invalid.password=
+
+#cau Hinh web driver
+browser=
+implicit.wait=
+
+#cau hinh extend report
+report.path=
+report.name=
+
+
