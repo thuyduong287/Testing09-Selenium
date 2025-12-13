@@ -80,4 +80,35 @@ public class HomePage {
               }
           }
     }
+
+    //Ham click vào menu admin
+    public void clickAdminMenu(){
+        //B1: Lay list cac menu item trong Home page
+        List<WebElement> menuItems = driver.findElements(sidebarMenuNames);
+        for(WebElement menuItem: menuItems){
+            String text = menuItem.getText().trim();
+            if(text.equals("Admin")){
+                //LUU Y: vi xpath cua sidebarMenuNames la text
+                //=>Lay the cha cua text menu (<a></a>)
+                WebElement adminLink = menuItem.findElement(By.xpath("./ancestor::a"));
+                adminLink.click();
+                break;
+            }
+        }
+    }
+
+    public void clickMyInfoMenu(){
+        //B1: Lay list cac menu item trong Home page
+        List<WebElement> menuItems = driver.findElements(sidebarMenuNames);
+        for(WebElement menuItem: menuItems){
+            String text = menuItem.getText().trim();
+            if(text.equals("My Info")){
+                //LUU Y: vi xpath cua sidebarMenuNames la text
+                //=>Lay the cha cua text menu (<a></a>)
+                WebElement adminLink = menuItem.findElement(By.xpath("./ancestor::a"));
+                adminLink.click();
+                break;
+            }
+        }
+    }
 }

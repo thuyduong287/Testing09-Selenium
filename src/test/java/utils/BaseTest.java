@@ -39,17 +39,27 @@ public class BaseTest {
         }
         extentTest = ExtendReportManager.createTest(testName, testDescription);
 
+        extentTest.info("Bat dau test case: "+ testName);
+
+
 //        B1: cấu hình ChromeDriver
         WebDriverManager.chromedriver().setup();
+        extentTest.info("Chrome driver setup");
 
 //        B2: cấu hình các tùy chọn
+        extentTest.info("Cau hinh chrome full screen");
         ChromeOptions options = new ChromeOptions();
+        //mở chrome ở chế độ full màn hình
         options.addArguments("--start-maximized");
 
 //        B3: khởi tạo ChromeDriver
+        extentTest.info("Khoi tao ChromeDriver");
         driver = new ChromeDriver(options);
 
 //        B4: Doi khoang 10s
+        //Neu chorme tao som hon 10s => tiep tuc
+        //Neu chrome tao sau 10s => báo error
+        extentTest.info("setup implicit wait 10s");
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
     }
 

@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary">Selenium test execution</span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">2025-12-06</span></a>
+<a href="#"><span class="badge badge-primary">2025-12-13</span></a>
 </li>
 </ul>
 </div>
@@ -84,9 +84,9 @@
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">testAccessHomeAfterLogin</p>
+            <p class="name">testUploadAvatar</p>
             <p class="text-sm">
-              <span>17:10:12 PM</span> / <span>00:00:10:947</span>
+              <span>17:29:59 PM</span> / <span>00:00:22:141</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -94,50 +94,95 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-fail">testAccessHomeAfterLogin</h5>
-<span class='badge badge-success'>12.06.2025 17:10:12</span>
-<span class='badge badge-danger'>12.06.2025 17:10:23</span>
-<span class='badge badge-default'>00:00:10:947</span>
+<h5 class="test-status text-fail">testUploadAvatar</h5>
+<span class='badge badge-success'>12.13.2025 17:29:59</span>
+<span class='badge badge-danger'>12.13.2025 17:30:21</span>
+<span class='badge badge-default'>00:00:22:141</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 </div>
-<div class="m-t-10 m-l-5">test casetestAccessHomeAfterLogin</div>
+<div class="m-t-10 m-l-5">test casetestUploadAvatar</div>
 </div>
 </div><div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>5:10:23 PM</td>
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:29:59 PM</td>
         <td>
-          Test case Failed: testAccessHomeAfterLogin
+          Bat dau test case: testUploadAvatar
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:29:59 PM</td>
+        <td>
+          Chrome driver setup
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:29:59 PM</td>
+        <td>
+          Cau hinh chrome full screen
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:29:59 PM</td>
+        <td>
+          Khoi tao ChromeDriver
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:30:02 PM</td>
+        <td>
+          setup implicit wait 10s
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:30:02 PM</td>
+        <td>
+          B1: Login vao he thong
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:30:07 PM</td>
+        <td>
+          B2: click vao menu My Info
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:30:11 PM</td>
+        <td>
+          B3: Click vao avatar
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>5:10:23 PM</td>
+        <td>5:30:21 PM</td>
         <td>
-          <textarea readonly class="code-block">org.openqa.selenium.JavascriptException: javascript error: argument is not defined
-  (Session info: chrome=142.0.7444.176)
+          Test case Failed: testUploadAvatar
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>5:30:21 PM</td>
+        <td>
+          <textarea readonly class="code-block">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: button.employee-image-action (tried for 10 second(s) with 500 milliseconds interval)
 Build info: version: '4.27.0', revision: 'd6e718d134'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4ac48a8e22e7469ebf13e2663532ecf4, executeScript {script=return argument[0].getAttribute('style');, args=[{element-6066-11e4-a52e-4f735466cecf=f.9BADF3D8E1FFBDD1A6CAE272DA1F3CEE.d.51732B80429BE4E9CB072AFE32CE7C32.e.24}]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\DUONGL~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50145}, goog:processID: 26412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50145/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:476)
-	at pages.HomePage.highlightMenuByName(HomePage.java:58)
-	at tests.HomeTest.testAccessHomeAfterLogin(HomeTest.java:43)
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.41, chrome: {chromedriverVersion: 143.0.7499.42 (24bdc8c48a0c..., userDataDir: C:\Users\DUONGL~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59335}, goog:processID: 34596, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59335/devtoo..., se:cdpVersion: 143.0.7499.41, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 65e2f5911643758dfe8ff5392a1cd9a0
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.MyInfoPage.clickAvatar(MyInfoPage.java:79)
+	at tests.HomeTest.testUploadAvatar(HomeTest.java:134)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -194,12 +239,12 @@ Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
 <span class="meta">
 <span class='badge log badge-danger'>1</span>
 </span>
-<p class="name">org.openqa.selenium.JavascriptException</p>
+<p class="name">org.openqa.selenium.TimeoutException</p>
 <p class="duration text-sm">1 tests</p>
 </div>
 <div class="test-contents d-none">
 <div class="info">
-<h4>org.openqa.selenium.JavascriptException</h4>
+<h4>org.openqa.selenium.TimeoutException</h4>
 <span status="fail" class='badge log badge-danger'>1 failed</span>
 </div>
 <table class='table table-sm mt-4'>
@@ -213,9 +258,9 @@ Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
 <tbody>
 <tr class="tag-test-status" status="fail">
 <td><span class="badge log fail-bg">Fail</span></td>
-<td>17:10:12 PM</td>
+<td>17:29:59 PM</td>
 <td>
-<a href="#" class="linked" test-id='1' id='1'>testAccessHomeAfterLogin</a>
+<a href="#" class="linked" test-id='1' id='1'>testUploadAvatar</a>
 </td>
 </tr>
 </tbody>
@@ -235,13 +280,13 @@ Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>2025-12-06</h3>
+<h3>2025-12-13</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>2025-12-06</h3>
+<h3>2025-12-13</h3>
 </div></div>
 </div>
 <div class="col-md-3">
@@ -294,8 +339,8 @@ Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
 <div class="card-footer">
 <div><small data-tooltip='0%'><b>0</b> events passed</small></div>
 <div>
-<small data-tooltip='100%'><b>2</b> events failed,
-<b data-tooltip='%'>0</b> others
+<small data-tooltip='20%'><b>2</b> events failed,
+<b data-tooltip='%'>8</b> others
 </small>
 </div>
 </div>
@@ -311,7 +356,7 @@ Session ID: 4ac48a8e22e7469ebf13e2663532ecf4
 </div></div>
 <script>
 var timeline = {
-"testAccessHomeAfterLogin":10.947
+"testUploadAvatar":22.141
 };
 </script>
 <div class="row">
@@ -341,7 +386,7 @@ passEvents: 0,
 failEvents: 2,
 warningEvents: 0,
 skipEvents: 0,
-infoEvents: 0
+infoEvents: 8
 };
 </script>        </div>
       </div>
